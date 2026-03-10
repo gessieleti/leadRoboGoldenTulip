@@ -1,0 +1,268 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 40px 20px;
+  color: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+/* CARD BASE */
+.card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 35px;
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* INPUTS */
+.input-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.input-group input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+  outline: none;
+}
+
+/* BOTÃO */
+.btn-primary {
+  margin-top: 10px;
+  padding: 14px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+
+/* GRID ROBÔS */
+.robot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.robot-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 25px;
+  transition: 0.4s;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.robot-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* EFEITO SELECIONADO */
+.robot-card.selected {
+  border: 2px solid #00c6ff;
+  box-shadow: 0 0 25px rgba(0,198,255,0.6);
+  transform: translateY(-5px);
+}
+
+.robot-card h2 {
+  margin-bottom: 10px;
+}
+
+.specs {
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.specs li {
+  margin-bottom: 5px;
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  margin-bottom: 15px;
+}
+
+.video-container iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
+
+.select-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.finalizar {
+  margin-top: 50px;
+  text-align: center;
+}
+.btn-finalizar {
+  display: block;
+  margin: 40px auto;
+  padding: 16px 40px;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+
+  cursor: pointer;
+
+  box-shadow: 0 10px 25px rgba(0,114,255,0.35);
+
+  transition: all 0.25s ease;
+}
+
+.btn-finalizar:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0,114,255,0.45);
+
+  background: linear-gradient(135deg, #00d4ff, #0084ff);
+}
+
+.btn-finalizar:active {
+  transform: scale(0.96);
+}
+
+/* TELA FINAL */
+
+.tela-final {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.85);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 999;
+}
+
+.hidden {
+  display: none;
+}
+
+.card-final {
+
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+
+  border-radius: 20px;
+
+  padding: 50px;
+
+  text-align: center;
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  max-width: 400px;
+
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.card-final h2 {
+  margin-bottom: 15px;
+}
+
+.card-final p {
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.btn-novo {
+
+  padding: 14px 30px;
+
+  border-radius: 12px;
+
+  border: none;
+
+  background: linear-gradient(135deg,#00c6ff,#0072ff);
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.btn-novo:hover {
+  transform: scale(1.05);
+}
+
+/* VALIDAÇÃO INPUT */
+
+.input-group input.erro-input {
+  border: 2px solid #ff4d4d;
+}
+
+.input-group input.sucesso-input {
+  border: 2px solid #00ff9d;
+}
+
+.erro {
+  font-size: 12px;
+  color: #ff4d4d;
+  margin-top: 5px;
+  height: 14px;
+}

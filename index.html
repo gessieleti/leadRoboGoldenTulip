@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Credenciamento</title>
+
+    <link rel="icon" type="image/png" href="image/logoWibagNoturno.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container center">
+      <div class="card">
+        <h1>Credenciamento</h1>
+
+        <form id="formCredenciamento">
+          <div class="input-group">
+            <label>Empresa</label>
+            <input type="text" id="empresa" required />
+          </div>
+
+          <div class="input-group">
+            <label>Representante</label>
+            <input type="text" id="representante" required />
+          </div>
+
+          <div class="input-group">
+            <label>Telefone</label>
+            <input
+              type="tel"
+              id="telefone"
+              placeholder="(00) 00000-0000"
+              required
+            />
+            <span class="erro" id="erroTelefone"></span>
+          </div>
+
+          <div class="input-group">
+            <label>Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="email@empresa.com"
+              required
+            />
+            <span class="erro" id="erroEmail"></span>
+          </div>
+
+          <button type="submit" class="btn-primary">Avançar</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seleção de Robôs</title>
+
+    <link rel="icon" type="image/png" href="image/logoWibagNoturno.png">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Escolha o Robô Ideal para seu Evento</h1>
+
+      <div class="robot-grid">
+        <!-- CC1 Pro -->
+        <div class="robot-card">
+          <h2>CC1 Pro</h2>
+          <p>
+            Robô de limpeza comercial totalmente autônomo, ideal para grandes
+            ambientes e eventos com alto fluxo.
+          </p>
+
+          <ul class="specs">
+            <li>✔ Varre, aspira, esfrega e seca</li>
+            <li>✔ Navegação LiDAR + VSLAM</li>
+            <li>✔ Autonomia prolongada</li>
+            <li>✔ Retorno automático para recarga</li>
+          </ul>
+
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/n11KgZnrjMA"
+              title="CC1 Pro"
+              frameborder="0"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="select-area">
+            <label>Selecionar</label>
+            <input type="checkbox" value="CC1 Pro" />
+          </div>
+        </div>
+
+        <!-- BellaBot Pro -->
+        <div class="robot-card">
+          <h2>BellaBot Pro</h2>
+          <p>
+            Robô de entrega interativo, perfeito para restaurantes, feiras e
+            ações promocionais.
+          </p>
+
+          <ul class="specs">
+            <li>✔ Capacidade de até 40kg</li>
+            <li>✔ 4 bandejas independentes</li>
+            <li>✔ Tela LCD interativa</li>
+            <li>✔ Design carismático</li>
+          </ul>
+
+          <div class="video-container">
+            <iframe
+              src="https://www.youtube.com/embed/MMUkyfJ9Yhc"
+              title="BellaBot"
+              frameborder="0"
+              allowfullscreen
+            >
+            </iframe>
+          </div>
+
+          <div class="select-area">
+            <label>Selecionar</label>
+            <input type="checkbox" value="BellaBot Pro" />
+          </div>
+        </div>
+
+        <!-- GreetingBot Nova -->
+        <div class="robot-card">
+          <h2>GreetingBot Nova</h2>
+          <p>
+            Robô de recepção com IA, ideal para credenciamento e atendimento
+            inteligente em eventos.
+          </p>
+
+          <ul class="specs">
+            <li>✔ Interação por voz com IA</li>
+            <li>✔ Tela HD 14"</li>
+            <li>✔ Multilíngue</li>
+            <li>✔ Navegação autônoma</li>
+          </ul>
+
+          <div class="video-container">
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/iXXamxae2vg?si=GhcMYEExGLmFi2jb"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <div class="select-area">
+            <label>Selecionar</label>
+            <input type="checkbox" value="GreetingBot Nova" />
+          </div>
+        </div>
+      </div>
+
+      <div class="finalizar">
+        <button class="btn-finalizar" onclick="finalizar()">
+          ✔ Confirmar Robôs
+        </button>
+      </div>
+    </div>
+
+    <div id="telaFinal" class="tela-final hidden">
+      <div class="card-final">
+        <h2>✅ Obrigado pelo interesse!</h2>
+
+        <p>
+          Recebemos suas informações.<br />
+          Nossa equipe entrará em contato em breve.
+        </p>
+
+        <button onclick="novoCadastro()" class="btn-novo">Novo cadastro</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
